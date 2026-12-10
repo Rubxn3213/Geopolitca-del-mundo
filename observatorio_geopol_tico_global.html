@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Observatorio Geopolítico | Análisis Internacional y Estrategia</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter y Merriweather para un toque editorial -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#172033',
+                            950: '#0b1120',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-300">
+
+    <!-- Barra de Navegación Superior -->
+    <header class="sticky top-0 z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo y Título -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-9 h-9 rounded-lg bg-blue-900 dark:bg-blue-700 flex items-center justify-center text-white shadow-sm">
+                        <i class="fa-solid fa-globe text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-lg tracking-tight text-slate-900 dark:text-white block leading-none">OBSERVATORIO</span>
+                        <span class="text-[11px] uppercase tracking-widest text-slate-500 dark:text-slate-400 font-semibold">Geopolítica & Estrategia</span>
+                    </div>
+                </div>
+
+                <!-- Navegación Desktop -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#panorama" class="text-slate-600 hover:text-blue-800 dark:text-slate-300 dark:hover:text-blue-400 transition">Panorama Global</a>
+                    <a href="#ejes" class="text-slate-600 hover:text-blue-800 dark:text-slate-300 dark:hover:text-blue-400 transition">Ejes Estratégicos</a>
+                    <a href="#regiones" class="text-slate-600 hover:text-blue-800 dark:text-slate-300 dark:hover:text-blue-400 transition">Análisis Regional</a>
+                    <a href="#glosario" class="text-slate-600 hover:text-blue-800 dark:text-slate-300 dark:hover:text-blue-400 transition">Conceptos Clave</a>
+                </nav>
+
+                <!-- Controles (Modo Oscuro / Menú Móvil) -->
+                <div class="flex items-center space-x-3">
+                    <button id="theme-toggle" aria-label="Cambiar tema" class="p-2.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
+                        <i id="theme-icon" class="fa-solid fa-moon"></i>
+                    </button>
+                    <button id="mobile-menu-btn" aria-label="Abrir menú" class="md:hidden p-2.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-4 space-y-2">
+            <a href="#panorama" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Panorama Global</a>
+            <a href="#ejes" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Ejes Estratégicos</a>
+            <a href="#regiones" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Análisis Regional</a>
+            <a href="#glosario" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Conceptos Clave</a>
+        </div>
+    </header>
+
+    <!-- Sección Hero / Destacado -->
+    <section id="panorama" class="relative bg-slate-900 text-white overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-900/60 border border-blue-700/50 text-blue-300 text-xs font-semibold tracking-wider uppercase">
+                        <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
+                        <span>Informe Especial • Dinámicas Internacionales</span>
+                    </div>
+                    <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-white">
+                        La transición hacia un orden internacional multipolar y fragmentado
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                        Analistas de relaciones internacionales y organismos multilaterales coinciden en que el sistema global atraviesa una reconfiguración estructural, marcada por la competencia tecnológica, la seguridad de las cadenas de suministro y el surgimiento de potencias medias.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#regiones" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium text-sm transition shadow-lg shadow-blue-900/30">
+                            Explorar Análisis Regional
+                        </a>
+                        <a href="#ejes" class="px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-medium text-sm transition">
+                            Ver Ejes Temáticos
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Indicadores / Perspectivas -->
+                <div class="lg:col-span-5">
+                    <div class="bg-slate-800/80 backdrop-blur-md border border-slate-700 rounded-2xl p-6 space-y-5 shadow-2xl">
+                        <div class="flex items-center justify-between border-b border-slate-700 pb-3">
+                            <h2 class="text-sm font-semibold uppercase tracking-wider text-slate-300">Vectores de Transformación</h2>
+                            <i class="fa-solid fa-compass text-blue-400"></i>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-700/60">
+                                <div class="flex justify-between items-center mb-1">
+                                    <span class="text-xs font-semibold text-blue-400 uppercase">Geoeconomía</span>
+                                    <span class="text-xs text-slate-400">Tendencia: Regionalización</span>
+                                </div>
+                                <p class="text-sm text-slate-300">Implementación de políticas industriales y estrategias de <em>nearshoring</em> para reducir vulnerabilidades externas.</p>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-700/60">
+                                <div class="flex justify-between items-center mb-1">
+                                    <span class="text-xs font-semibold text-emerald-400 uppercase">Transición Energética</span>
+                                    <span class="text-xs text-slate-400">Minerales Críticos</span>
+                                </div>
+                                <p class="text-sm text-slate-300">Disputa por el acceso y procesamiento de litio, cobalto y tierras raras esenciales para tecnologías limpias.</p>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-700/60">
+                                <div class="flex justify-between items-center mb-1">
+                                    <span class="text-xs font-semibold text-amber-400 uppercase">Gobernanza Global</span>
+                                    <span class="text-xs text-slate-400">Foros Ampliados</span>
+                                </div>
+                                <p class="text-sm text-slate-300">Debates sobre la reforma de instituciones financieras internacionales y la ampliación de bloques como el G20 y BRICS+.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Interactiva: Ejes Estratégicos -->
+    <section id="ejes" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">Dimensiones del Poder</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Ejes Estratégicos Contemporáneos</h2>
+            <p class="text-slate-600 dark:text-slate-400 mt-2 max-w-3xl text-sm sm:text-base">
+                Selecciona una dimensión para examinar las distintas perspectivas teóricas y prácticas que definen el tablero internacional actual.
+            </p>
+        </div>
+
+        <!-- Selector de Pestañas Interactivas -->
+        <div class="flex flex-wrap gap-2 mb-8" id="axis-tabs">
+            <button data-axis="comercio" class="axis-btn active px-4 py-2.5 rounded-xl text-sm font-medium bg-blue-900 text-white shadow-sm transition">
+                <i class="fa-solid fa-ship mr-2"></i>Comercio y Rutas
+            </button>
+            <button data-axis="tecnologia" class="axis-btn px-4 py-2.5 rounded-xl text-sm font-medium bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
+                <i class="fa-solid fa-microchip mr-2"></i>Soberanía Tecnológica
+            </button>
+            <button data-axis="energia" class="axis-btn px-4 py-2.5 rounded-xl text-sm font-medium bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
+                <i class="fa-solid fa-bolt mr-2"></i>Energía y Clima
+            </button>
+            <button data-axis="diplomacia" class="axis-btn px-4 py-2.5 rounded-xl text-sm font-medium bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
+                <i class="fa-solid fa-scale-balanced mr-2"></i>Multilateralismo
+            </button>
+        </div>
+
+        <!-- Contenedor Dinámico del Eje Seleccionado -->
+        <div id="axis-content" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-sm transition-all">
+            <!-- El contenido se inyecta mediante JavaScript -->
+        </div>
+    </section>
+
+    <!-- Sección de Análisis Regional con Filtros -->
+    <section id="regiones" class="py-16 bg-slate-100/70 dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">Geografía Política</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Panorama por Regiones</h2>
+                </div>
+                
+                <!-- Filtro por Región -->
+                <div class="flex flex-wrap gap-2" id="region-filters">
+                    <button data-region="all" class="region-filter active px-3.5 py-2 rounded-lg text-xs font-semibold bg-slate-900 text-white dark:bg-blue-600 transition">Todas</button>
+                    <button data-region="europa" class="region-filter px-3.5 py-2 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 transition">Europa</button>
+                    <button data-region="indopacifico" class="region-filter px-3.5 py-2 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 transition">Indo-Pacífico</button>
+                    <button data-region="americas" class="region-filter px-3.5 py-2 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 transition">Américas</button>
+                    <button data-region="mena-africa" class="region-filter px-3.5 py-2 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 transition">Oriente Medio y África</button>
+                </div>
+            </div>
+
+            <!-- Grid de Artículos / Dossiers -->
+            <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Tarjetas generadas dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Glosario de Conceptos Geopolíticos -->
+    <section id="glosario" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">Marco Teórico</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Glosario de Conceptos Clave</h2>
+            <p class="text-slate-600 dark:text-slate-400 mt-2 text-sm sm:text-base">
+                Terminología fundamental utilizada en el análisis académico y diplomático de las relaciones internacionales.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+                <h3 class="font-bold text-base text-slate-900 dark:text-white mb-2">Autonomía Estratégica</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Capacidad de un Estado o bloque regional para definir sus propias prioridades y tomar decisiones en materia de defensa, economía y tecnología sin dependencia crítica de terceros.
+                </p>
+            </div>
+            <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+                <h3 class="font-bold text-base text-slate-900 dark:text-white mb-2">Chokepoints (Puntos de Estrangulamiento)</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Pasos marítimos o terrestres estrechos de vital importancia estratégica (como Ormuz, Malaca o Suez) por donde transita un alto porcentaje del comercio y la energía mundial.
+                </p>
+            </div>
+            <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+                <h3 class="font-bold text-base text-slate-900 dark:text-white mb-2">Poder Blando (Soft Power)</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Concepto acuñado por Joseph Nye que describe la habilidad de un actor político para influir en otros mediante la atracción cultural, los valores políticos y la diplomacia, en lugar de la coerción.
+                </p>
+            </div>
+            <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+                <h3 class="font-bold text-base text-slate-900 dark:text-white mb-2">Friend-shoring</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Práctica comercial consistente en reubicar las redes de suministro y manufactura hacia países considerados aliados geopolíticos o con marcos regulatorios afines.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de Lectura de Dossier -->
+    <div id="article-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl max-w-2xl w-full max-h-[85vh] overflow-y-auto shadow-2xl p-6 sm:p-8 relative">
+            <button id="close-modal" aria-label="Cerrar ventana" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 flex items-center justify-center hover:bg-slate-200 dark:hover:bg-slate-700 transition">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="modal-body" class="space-y-4">
+                <!-- Contenido dinámico del dossier -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Pie de Página -->
+    <footer class="bg-slate-900 text-slate-400 border-t border-slate-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-6">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-lg bg-blue-800 flex items-center justify-center text-white">
+                    <i class="fa-solid fa-globe text-sm"></i>
+                </div>
+                <span class="font-serif font-bold text-white tracking-tight">OBSERVATORIO GEOPOLÍTICO</span>
+            </div>
+            <p class="text-xs text-center sm:text-right max-w-md">
+                Plataforma educativa de divulgación sobre relaciones internacionales, geoeconomía y estudios estratégicos. Enfoque plural basado en análisis institucionales.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Lógica JavaScript -->
+    <script>
+        // Datos estructurados de los Ejes Estratégicos
+        const axesData = {
+            comercio: {
+                title: "Reconfiguración de las Cadenas de Suministro y Rutas Marítimas",
+                subtitle: "Entre la eficiencia global y la resiliencia regional",
+                summary: "Durante décadas, el comercio internacional priorizó la reducción de costos mediante cadenas de suministro hiperglobalizadas. Actualmente, organismos como la Organización Mundial del Comercio (OMC) señalan un giro hacia la diversificación geográfica y la seguridad logística.",
+                perspectives: [
+                    {
+                        actor: "Enfoque de Resiliencia y Seguridad",
+                        text: "Diversos gobiernos argumentan que concentrar la producción de bienes críticos en una sola región expone a las economías a interrupciones por crisis sanitarias, desastres naturales o tensiones diplomáticas."
+                    },
+                    {
+                        actor: "Enfoque de Integración Abierta",
+                        text: "Economistas y centros de estudio advierten que una fragmentación excesiva en bloques comerciales podría reducir el crecimiento económico global y encarecer los bienes de consumo."
+                    }
+                ],
+                keyPoints: ["Corredores comerciales alternativos (Ártico, corredores terrestres euroasiáticos)", "Digitalización aduanera y seguridad portuaria", "Acuerdos comerciales regionales de nueva generación"]
+            },
+            tecnologia: {
+                title: "Soberanía Tecnológica, Semiconductores e Inteligencia Artificial",
+                subtitle: "La innovación como núcleo de la competitividad estatal",
+                summary: "El control sobre el diseño y fabricación de microprocesadores avanzados, las redes de telecomunicaciones y la gobernanza de la inteligencia artificial se ha convertido en un factor central de la política exterior.",
+                perspectives: [
+                    {
+                        actor: "Políticas de Impulso Industrial",
+                        text: "Potencias como Estados Unidos, la Unión Europea, China, Corea del Sur y Japón han aprobado paquetes de subsidios multimillonarios para fortalecer sus ecosistemas nacionales de investigación y manufactura."
+                    },
+                    {
+                        actor: "Cooperación y Estándares Globales",
+                        text: "Foros internacionales debaten cómo establecer normas comunes de seguridad en IA y evitar una bifurcación incompatible de los estándares técnicos mundiales."
+                    }
+                ],
+                keyPoints: ["Cadenas de valor de semiconductores (litografía, diseño y ensamblaje)", "Ciberseguridad de infraestructuras críticas", "Gobernanza internacional de la Inteligencia Artificial"]
+            },
+            energia: {
+                title: "Geopolítica de la Transición Energética y Recursos Críticos",
+                subtitle: "Nuevas interdependencias en la descarbonización global",
+                summary: "Según informes de la Agencia Internacional de la Energía (AIE), el tránsito hacia energías renovables modifica el mapa tradicional de productores y consumidores, desplazando parte de la atención desde los hidrocarburos hacia los minerales estratégicos.",
+                perspectives: [
+                    {
+                        actor: "Países Ricos en Recursos",
+                        text: "Naciones de América Latina, África y el Sudeste Asiático buscan no solo exportar materias primas (litio, cobre, níquel), sino desarrollar capacidades locales de refinación y valor agregado."
+                    },
+                    {
+                        actor: "Seguridad Energética Inmediata",
+                        text: "Los Estados equilibran sus metas climáticas a largo plazo con la necesidad de garantizar el suministro estable y asequible de gas natural y electricidad en el corto plazo."
+                    }
+                ],
+                keyPoints: ["Cadenas de refinación de tierras raras y baterías", "Desarrollo del hidrógeno verde como vector exportable", "Financiación climática hacia economías en desarrollo"]
+            },
+            diplomacia: {
+                title: "Evolución del Multilateralismo y las Potencias Medias",
+                subtitle: "Diplomacia de geometría variable en el siglo XXI",
+                summary: "Ante los desafíos en el consenso dentro de organismos tradicionales como el Consejo de Seguridad de la ONU, ganan protagonismo las agrupaciones minilaterales y la diplomacia de no alineamiento activo.",
+                perspectives: [
+                    {
+                        actor: "Pragmatismo de Potencias Medias",
+                        text: "Países como India, Brasil, Indonesia, Turquía o Arabia Saudita practican una política exterior multivectorial, manteniendo vínculos económicos y de seguridad con distintos polos simultáneamente."
+                    },
+                    {
+                        actor: "Reforma Institucional",
+                        text: "Existe un consenso creciente sobre la necesidad de actualizar la representación de las regiones en desarrollo dentro del Banco Mundial, el FMI y las Naciones Unidas."
+                    }
+                ],
+                keyPoints: ["Ampliación de foros como el G20 (incorporación de la Unión Africana)", "Diplomacia científica y sanitaria global", "Mediación regional en conflictos"]
+            }
+        };
+
+        // Datos de Artículos / Dossiers Regionales
+        const regionalArticles = [
+            {
+                id: 1,
+                region: "europa",
+                regionLabel: "Europa",
+                tag: "Integración y Defensa",
+                title: "La Unión Europea ante el reto de la competitividad y la seguridad",
+                excerpt: "El debate europeo gira en torno a la financiación de su transición verde, la base industrial de defensa y la futura ampliación hacia los Balcanes Occidentales y Europa del Este.",
+                fullText: "Las instituciones comunitarias analizan informes estratégicos sobre productividad e inversión conjunta. Mientras los Estados miembros buscan reforzar sus capacidades de defensa coordinadas con la OTAN, persisten debates internos sobre las reglas fiscales, la política agrícola y la gestión de los flujos migratorios en las fronteras exteriores.",
+                sources: "Contexto basado en análisis del Servicio Europeo de Acción Exterior y centros de estudios europeos."
+            },
+            {
+                id: 2,
+                region: "indopacifico",
+                regionLabel: "Indo-Pacífico",
+                tag: "Comercio y Seguridad Marítima",
+                title: "El papel central de la ASEAN en el equilibrio del Indo-Pacífico",
+                excerpt: "Los países del Sudeste Asiático buscan preservar su centralidad diplomática e impulsar el crecimiento económico en medio de la competencia entre grandes potencias.",
+                fullText: "La Asociación de Naciones del Sudeste Asiático (ASEAN) constituye uno de los motores del crecimiento económico mundial. A través de acuerdos como la Asociación Económica Integral Regional (RCEP), sus miembros promueven la integración comercial mientras abogan por la resolución pacífica de controversias marítimas conforme al derecho internacional (CONVEMAR).",
+                sources: "Contexto basado en informes del Banco Asiático de Desarrollo y comunicados de la ASEAN."
+            },
+            {
+                id: 3,
+                region: "americas",
+                regionLabel: "Américas",
+                tag: "Recursos e Integración",
+                title: "América Latina en el mapa de la seguridad alimentaria y energética",
+                excerpt: "La región cuenta con vastas reservas de agua dulce, biodiversidad, hidrocarburos y minerales críticos, posicionándose como un socio clave para la transición global.",
+                fullText: "Analistas regionales destacan el potencial de América Latina para atraer inversiones vinculadas a la relocalización de cadenas productivas en Norteamérica y al suministro de minerales estratégicos en Sudamérica. No obstante, los países enfrentan el desafío común de fortalecer la integración física regional, mejorar la productividad y consolidar la seguridad ciudadana.",
+                sources: "Contexto basado en estudios de la CEPAL y el Banco Interamericano de Desarrollo (BID)."
+            },
+            {
+                id: 4,
+                region: "mena-africa",
+                regionLabel: "Oriente Medio y África",
+                tag: "Demografía y Conectividad",
+                title: "Diversificación económica en el Golfo y el auge demográfico africano",
+                excerpt: "Las monarquías del Golfo invierten en tecnología y logística global, mientras África consolida su Área de Libre Comercio Continental (AfCFTA).",
+                fullText: "En Oriente Medio, las estrategias nacionales de diversificación buscan reducir la dependencia de los ingresos petroleros mediante inversiones en infraestructura portuaria, energías renovables e inteligencia artificial, aunque la estabilidad regional sigue condicionada por los conflictos abiertos. Paralelamente, el continente africano proyecta el mayor crecimiento demográfico del mundo, impulsando iniciativas propias de comercio intrarregional.",
+                sources: "Contexto basado en datos de la Unión Africana y organismos económicos regionales."
+            },
+            {
+                id: 5,
+                region: "indopacifico",
+                regionLabel: "Indo-Pacífico",
+                tag: "Demografía y Manufactura",
+                title: "India y su proyección como potencia económica y tecnológica",
+                excerpt: "Con una población joven y una amplia infraestructura digital pública, Nueva Delhi amplía su influencia en el Sur Global y en las cadenas de manufactura.",
+                fullText: "India combina altas tasas de crecimiento del PIB con una diplomacia activa que participa tanto en el diálogo cuadrilateral QUAD como en el grupo BRICS. Su estrategia busca atraer inversiones en electrónica y manufactura avanzada, al tiempo que lidera iniciativas sobre transición solar y gobernanza digital para países en desarrollo.",
+                sources: "Contexto basado en reportes del Fondo Monetario Internacional (FMI)."
+            },
+            {
+                id: 6,
+                region: "europa",
+                regionLabel: "Europa",
+                tag: "Energía e Infraestructura",
+                title: "La transformación del mapa energético europeo y las interconexiones",
+                excerpt: "La diversificación de proveedores de gas natural licuado y el despliegue acelerado de renovables redibujan las rutas energéticas del continente.",
+                fullText: "Tras reducir drásticamente su dependencia de los gasoductos tradicionales procedentes de Rusia, Europa ha incrementado su capacidad de regasificación e interconexión eléctrica. El reto actual radica en reducir los costos energéticos para mantener la competitividad de su industria pesada y química.",
+                sources: "Contexto basado en reportes de la Agencia Internacional de la Energía (AIE)."
+            }
+        ];
+
+        // Renderizar el contenido del Eje Estratégico activo
+        function renderAxis(axisKey) {
+            const data = axesData[axisKey];
+            const container = document.getElementById('axis-content');
+            if (!data || !container) return;
+
+            container.innerHTML = `
+                <div class="space-y-6">
+                    <div class="border-b border-slate-200 dark:border-slate-800 pb-4">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-blue-700 dark:text-blue-400">${data.subtitle}</span>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mt-1">${data.title}</h3>
+                    </div>
+                    
+                    <p class="text-slate-700 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
+                        ${data.summary}
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        ${data.perspectives.map(p => `
+                            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700">
+                                <h4 class="font-bold text-sm text-slate-900 dark:text-white mb-1.5 flex items-center">
+                                    <span class="w-2 h-2 rounded-full bg-blue-600 mr-2"></span>
+                                    ${p.actor}
+                                </h4>
+                                <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">${p.text}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+
+                    <div class="pt-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 block mb-2.5">Factores de seguimiento:</span>
+                        <div class="flex flex-wrap gap-2">
+                            ${data.keyPoints.map(kp => `
+                                <span class="px-3 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-950/60 text-blue-900 dark:text-blue-300 border border-blue-200/60 dark:border-blue-800/60 text-xs font-medium">
+                                    ${kp}
+                                </span>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Renderizar tarjetas regionales
+        function renderArticles(filterRegion = 'all') {
+            const grid = document.getElementById('articles-grid');
+            if (!grid) return;
+
+            const filtered = filterRegion === 'all' 
+                ? regionalArticles 
+                : regionalArticles.filter(art => art.region === filterRegion);
+
+            grid.innerHTML = filtered.map(art => `
+                <article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-semibold">
+                                ${art.regionLabel}
+                            </span>
+                            <span class="text-xs font-medium text-blue-700 dark:text-blue-400">${art.tag}</span>
+                        </div>
+                        <h3 class="font-serif font-bold text-lg text-slate-900 dark:text-white mb-2.5 leading-snug">
+                            ${art.title}
+                        </h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
+                            ${art.excerpt}
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+                        <span class="text-[11px] text-slate-400">Dossier analítico</span>
+                        <button onclick="openModal(${art.id})" class="text-xs font-semibold text-blue-700 dark:text-blue-400 hover:underline flex items-center gap-1 py-1">
+                            Leer análisis <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        // Abrir Modal de Dossier
+        function openModal(id) {
+            const article = regionalArticles.find(a => a.id === id);
+            const modal = document.getElementById('article-modal');
+            const modalBody = document.getElementById('modal-body');
+            if (!article || !modal || !modalBody) return;
+
+            modalBody.innerHTML = `
+                <div class="flex items-center space-x-2">
+                    <span class="px-2.5 py-1 rounded-md bg-blue-100 dark:bg-blue-900/50 text-blue-800 dark:text-blue-300 text-xs font-semibold">
+                        ${article.regionLabel}
+                    </span>
+                    <span class="text-xs text-slate-500 dark:text-slate-400">${article.tag}</span>
+                </div>
+                <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-900 dark:text-white leading-snug pr-8">
+                    ${article.title}
+                </h3>
+                <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed font-medium">
+                    ${article.excerpt}
+                </p>
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                    ${article.fullText}
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 italic pt-2">
+                    <i class="fa-solid fa-book-open mr-1"></i> ${article.sources}
+                </p>
+            `;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        // Inicialización de eventos al cargar el DOM
+        document.addEventListener('DOMContentLoaded', () => {
+            // Render inicial
+            renderAxis('comercio');
+            renderArticles('all');
+
+            // Pestañas de Ejes Estratégicos
+            const axisButtons = document.querySelectorAll('.axis-btn');
+            axisButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    axisButtons.forEach(b => {
+                        b.classList.remove('bg-blue-900', 'text-white', 'shadow-sm');
+                        b.classList.add('bg-white', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-700');
+                    });
+                    btn.classList.remove('bg-white', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-700');
+                    btn.classList.add('bg-blue-900', 'text-white', 'shadow-sm');
+                    renderAxis(btn.dataset.axis);
+                });
+            });
+
+            // Filtros de Región
+            const regionButtons = document.querySelectorAll('.region-filter');
+            regionButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    regionButtons.forEach(b => {
+                        b.classList.remove('bg-slate-900', 'text-white', 'dark:bg-blue-600');
+                        b.classList.add('bg-white', 'dark:bg-slate-800', 'text-slate-600', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-700');
+                    });
+                    btn.classList.remove('bg-white', 'dark:bg-slate-800', 'text-slate-600', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-700');
+                    btn.classList.add('bg-slate-900', 'text-white', 'dark:bg-blue-600');
+                    renderArticles(btn.dataset.region);
+                });
+            });
+
+            // Cerrar modal
+            const modal = document.getElementById('article-modal');
+            const closeModalBtn = document.getElementById('close-modal');
+            closeModalBtn.addEventListener('click', () => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            });
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                }
+            });
+
+            // Alternar Tema Claro / Oscuro
+            const themeToggle = document.getElementById('theme-toggle');
+            const themeIcon = document.getElementById('theme-icon');
+            themeToggle.addEventListener('click', () => {
+                document.documentElement.classList.toggle('dark');
+                const isDark = document.documentElement.classList.contains('dark');
+                themeIcon.className = isDark ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+            });
+
+            // Menú móvil
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
